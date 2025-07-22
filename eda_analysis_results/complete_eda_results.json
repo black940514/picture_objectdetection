@@ -1,0 +1,595 @@
+{
+  "project_title": "AI 기반 아동 미술심리 진단 프로젝트 - 종합 EDA 결과",
+  "analysis_date": "2024-01-XX",
+  "dataset_overview": {
+    "train": {
+      "나무": {
+        "images": 11200,
+        "labels": 11200,
+        "match_rate": 1.0
+      },
+      "집": {
+        "images": 11200,
+        "labels": 11200,
+        "match_rate": 1.0
+      },
+      "남자사람": {
+        "images": 11200,
+        "labels": 11200,
+        "match_rate": 1.0
+      },
+      "여자사람": {
+        "images": 11200,
+        "labels": 11200,
+        "match_rate": 1.0
+      }
+    },
+    "validation": {
+      "나무": {
+        "images": 1400,
+        "labels": 1400,
+        "match_rate": 1.0
+      },
+      "집": {
+        "images": 1400,
+        "labels": 1400,
+        "match_rate": 1.0
+      },
+      "남자사람": {
+        "images": 1400,
+        "labels": 1400,
+        "match_rate": 1.0
+      },
+      "여자사람": {
+        "images": 1400,
+        "labels": 1400,
+        "match_rate": 1.0
+      }
+    },
+    "total_images": 44800,
+    "total_annotations": 44800
+  },
+  "annotation_analysis": {
+    "class_distribution": {
+      "집전체": 1000,
+      "지붕": 1017,
+      "집벽": 1024,
+      "문": 1022,
+      "창문": 1729,
+      "굴뚝": 1011,
+      "연기": 1011,
+      "울타리": 1467,
+      "길": 1050,
+      "연못": 1007,
+      "산": 1161,
+      "나무": 1236,
+      "꽃": 4136,
+      "잔디": 3955,
+      "태양": 1001,
+      "나무전체": 1000,
+      "기둥": 1000,
+      "수관": 1069,
+      "가지": 1552,
+      "뿌리": 1015,
+      "나뭇잎": 2879,
+      "열매": 3442,
+      "그네": 1006,
+      "새": 1092,
+      "다람쥐": 1018,
+      "구름": 1858,
+      "달": 1008,
+      "별": 3037
+    },
+    "age_distribution": {
+      "10세": 316,
+      "13세": 399,
+      "9세": 211,
+      "12세": 448,
+      "11세": 411,
+      "8세": 196,
+      "7세": 19
+    },
+    "total_annotations": 43803
+  },
+  "htd_components": {
+    "house_components": {
+      "집전체": {
+        "count": 1000,
+        "presence_rate": 4.798925040790863,
+        "avg_size": 349491.755,
+        "size_std": 218096.53675244452,
+        "typical_position": [
+          575.526,
+          519.4245
+        ]
+      },
+      "지붕": {
+        "count": 1017,
+        "presence_rate": 4.880506766484308,
+        "avg_size": 142169.46607669618,
+        "size_std": 94860.8427264108,
+        "typical_position": [
+          574.2694198623402,
+          376.2261553588987
+        ]
+      },
+      "집벽": {
+        "count": 1024,
+        "presence_rate": 4.9140992417698435,
+        "avg_size": 189519.6533203125,
+        "size_std": 135015.8859076628,
+        "typical_position": [
+          577.16162109375,
+          640.10302734375
+        ]
+      },
+      "문": {
+        "count": 1022,
+        "presence_rate": 4.904501391688262,
+        "avg_size": 25900.398238747555,
+        "size_std": 23516.419523424087,
+        "typical_position": [
+          584.1619373776908,
+          723.5616438356165
+        ]
+      },
+      "창문": {
+        "count": 1729,
+        "presence_rate": 8.297341395527402,
+        "avg_size": 11972.934065934065,
+        "size_std": 11638.97716617817,
+        "typical_position": [
+          576.168016194332,
+          573.1197223828802
+        ]
+      },
+      "굴뚝": {
+        "count": 1011,
+        "presence_rate": 4.851713216239562,
+        "avg_size": 52209.466864490605,
+        "size_std": 39869.308336331414,
+        "typical_position": [
+          650.7240356083086,
+          244.1612265084075
+        ]
+      },
+      "연기": {
+        "count": 1011,
+        "presence_rate": 4.851713216239562,
+        "avg_size": 24462.419386745798,
+        "size_std": 23937.260199976237,
+        "typical_position": [
+          657.6844708209693,
+          180.3803165182987
+        ]
+      },
+      "울타리": {
+        "count": 1467,
+        "presence_rate": 7.040023034840195,
+        "avg_size": 109598.66189502386,
+        "size_std": 137891.73217231125,
+        "typical_position": [
+          606.6336059986367,
+          784.0
+        ]
+      },
+      "길": {
+        "count": 1050,
+        "presence_rate": 5.0388712928304065,
+        "avg_size": 210806.05904761906,
+        "size_std": 186057.04073420246,
+        "typical_position": [
+          624.2280952380952,
+          900.374761904762
+        ]
+      }
+    },
+    "tree_components": {
+      "나무전체": {
+        "count": 1000,
+        "presence_rate": 4.354452427607228,
+        "avg_size": 757793.549,
+        "size_std": 315800.25694571016,
+        "typical_position": [
+          576.709,
+          613.2805
+        ]
+      },
+      "기둥": {
+        "count": 1000,
+        "presence_rate": 4.354452427607228,
+        "avg_size": 158342.8,
+        "size_std": 91955.3798756771,
+        "typical_position": [
+          553.154,
+          713.277
+        ]
+      },
+      "수관": {
+        "count": 1069,
+        "presence_rate": 4.654909645112127,
+        "avg_size": 290937.38634237606,
+        "size_std": 183725.01526007816,
+        "typical_position": [
+          565.5102899906454,
+          332.4719363891487
+        ]
+      },
+      "가지": {
+        "count": 1552,
+        "presence_rate": 6.758110167646418,
+        "avg_size": 86193.15592783505,
+        "size_std": 98403.35602748251,
+        "typical_position": [
+          581.1050257731958,
+          441.05380154639175
+        ]
+      },
+      "뿌리": {
+        "count": 1015,
+        "presence_rate": 4.419769214021336,
+        "avg_size": 77928.40886699507,
+        "size_std": 71437.15444611652,
+        "typical_position": [
+          552.5152709359606,
+          1044.2852216748768
+        ]
+      },
+      "나뭇잎": {
+        "count": 2879,
+        "presence_rate": 12.536468539081211,
+        "avg_size": 4915.756165335186,
+        "size_std": 4317.844955375493,
+        "typical_position": [
+          568.3456061132338,
+          422.0482806530045
+        ]
+      },
+      "꽃": {
+        "count": 1989,
+        "presence_rate": 8.661005878510778,
+        "avg_size": 17289.68728004022,
+        "size_std": 19476.970454907823,
+        "typical_position": [
+          639.5148315736551,
+          811.0077928607341
+        ]
+      },
+      "열매": {
+        "count": 3442,
+        "presence_rate": 14.98802525582408,
+        "avg_size": 4526.592969203951,
+        "size_std": 3487.2357531611633,
+        "typical_position": [
+          576.3041836141778,
+          361.46484601975595
+        ]
+      },
+      "그네": {
+        "count": 1006,
+        "presence_rate": 4.380579142172872,
+        "avg_size": 99435.4184890656,
+        "size_std": 75841.96441717171,
+        "typical_position": [
+          713.4850894632207,
+          670.6948310139165
+        ]
+      }
+    }
+  },
+  "challenging_cases": {
+    "size_challenges": {
+      "very_small": 2188,
+      "very_large": 2191,
+      "size_range": [
+        80.0,
+        1638400.0
+      ]
+    },
+    "position_challenges": {
+      "near_edges": 43803,
+      "edge_percentage": 100.0
+    },
+    "completeness_challenges": {
+      "house_incomplete": 5,
+      "tree_incomplete": 3
+    },
+    "detection_difficulty": {
+      "집전체": {
+        "score": 21817550.536666878,
+        "size_variability": 218096.53675244452,
+        "position_spread": 157.91722844791906,
+        "frequency": 1000,
+        "avg_size": 349491.755
+      },
+      "지붕": {
+        "score": 9494056.178207573,
+        "size_variability": 94860.8427264108,
+        "position_spread": 159.41844564505675,
+        "frequency": 1017,
+        "avg_size": 142169.46607669618
+      },
+      "집벽": {
+        "score": 13510006.859671798,
+        "size_variability": 135015.8859076628,
+        "position_spread": 168.34584685929104,
+        "frequency": 1024,
+        "avg_size": 189519.6533203125
+      },
+      "문": {
+        "score": 2361137.5553223332,
+        "size_variability": 23516.419523424087,
+        "position_spread": 189.8924901191386,
+        "frequency": 1022,
+        "avg_size": 25900.398238747555
+      },
+      "창문": {
+        "score": 1173692.5108751566,
+        "size_variability": 11638.97716617817,
+        "position_spread": 195.88431775009866,
+        "frequency": 1729,
+        "avg_size": 11972.934065934065
+      },
+      "굴뚝": {
+        "score": 3996402.9304080256,
+        "size_variability": 39869.308336331414,
+        "position_spread": 189.42215310018213,
+        "frequency": 1011,
+        "avg_size": 52209.466864490605
+      },
+      "연기": {
+        "score": 2403461.1201724513,
+        "size_variability": 23937.260199976237,
+        "position_spread": 194.68222109470568,
+        "frequency": 1011,
+        "avg_size": 24462.419386745798
+      },
+      "울타리": {
+        "score": 13803380.455410188,
+        "size_variability": 137891.73217231125,
+        "position_spread": 284.13113031428077,
+        "frequency": 1467,
+        "avg_size": 109598.66189502386
+      },
+      "길": {
+        "score": 18617468.549392886,
+        "size_variability": 186057.04073420246,
+        "position_spread": 235.2704718328373,
+        "frequency": 1050,
+        "avg_size": 210806.05904761906
+      },
+      "연못": {
+        "score": 6143889.701760235,
+        "size_variability": 61282.92176613831,
+        "position_spread": 311.9306419525399,
+        "frequency": 1007,
+        "avg_size": 85216.69414101291
+      },
+      "산": {
+        "score": 17880897.98195277,
+        "size_variability": 178690.32671098027,
+        "position_spread": 237.28899056511588,
+        "frequency": 1161,
+        "avg_size": 204536.5305770887
+      },
+      "나무": {
+        "score": 8410334.057048231,
+        "size_variability": 83939.44740357107,
+        "position_spread": 327.7701525905925,
+        "frequency": 1236,
+        "avg_size": 93784.51132686084
+      },
+      "꽃": {
+        "score": 1642112.2851711363,
+        "size_variability": 16264.840460497955,
+        "position_spread": 312.5599468231786,
+        "frequency": 4136,
+        "avg_size": 14610.668520309478
+      },
+      "잔디": {
+        "score": 7268181.363409572,
+        "size_variability": 72538.32358489058,
+        "position_spread": 286.97504150826325,
+        "frequency": 3955,
+        "avg_size": 16610.355246523388
+      },
+      "태양": {
+        "score": 3951385.1538276556,
+        "size_variability": 39386.92454847723,
+        "position_spread": 253.8339995752011,
+        "frequency": 1001,
+        "avg_size": 57678.81418581418
+      },
+      "나무전체": {
+        "score": 31586114.131046303,
+        "size_variability": 315800.25694571016,
+        "position_spread": 121.74872950540647,
+        "frequency": 1000,
+        "avg_size": 757793.549
+      },
+      "기둥": {
+        "score": 9202781.106194917,
+        "size_variability": 91955.3798756771,
+        "position_spread": 144.8423725428891,
+        "frequency": 1000,
+        "avg_size": 158342.8
+      },
+      "수관": {
+        "score": 18379980.40796616,
+        "size_variability": 183725.01526007816,
+        "position_spread": 149.55893009230812,
+        "frequency": 1069,
+        "avg_size": 290937.38634237606
+      },
+      "가지": {
+        "score": 9849908.876571814,
+        "size_variability": 98403.35602748251,
+        "position_spread": 191.45258987103864,
+        "frequency": 1552,
+        "avg_size": 86193.15592783505
+      },
+      "뿌리": {
+        "score": 7151474.496988532,
+        "size_variability": 71437.15444611652,
+        "position_spread": 155.16134310153925,
+        "frequency": 1015,
+        "avg_size": 77928.40886699507
+      },
+      "나뭇잎": {
+        "score": 444663.46760819707,
+        "size_variability": 4317.844955375493,
+        "position_spread": 257.57249451572255,
+        "frequency": 2879,
+        "avg_size": 4915.756165335186
+      },
+      "열매": {
+        "score": 360434.7968775646,
+        "size_variability": 3487.2357531611633,
+        "position_spread": 234.21862060953555,
+        "frequency": 3442,
+        "avg_size": 4526.592969203951
+      },
+      "그네": {
+        "score": 7596014.692586348,
+        "size_variability": 75841.96441717171,
+        "position_spread": 236.34513666582532,
+        "frequency": 1006,
+        "avg_size": 99435.4184890656
+      },
+      "새": {
+        "score": 2147753.931979786,
+        "size_variability": 21334.723424044983,
+        "position_spread": 285.6134764790849,
+        "frequency": 1092,
+        "avg_size": 23905.5989010989
+      },
+      "다람쥐": {
+        "score": 2965988.1065072166,
+        "size_variability": 29521.66391026165,
+        "position_spread": 276.41466324883993,
+        "frequency": 1018,
+        "avg_size": 29535.89587426326
+      },
+      "구름": {
+        "score": 2363654.2084520273,
+        "size_variability": 23505.41904533582,
+        "position_spread": 262.2353140998326,
+        "frequency": 1858,
+        "avg_size": 31153.233584499463
+      },
+      "달": {
+        "score": 1685656.6993945048,
+        "size_variability": 16721.238680070503,
+        "position_spread": 270.6367864702577,
+        "frequency": 1008,
+        "avg_size": 22253.095238095237
+      },
+      "별": {
+        "score": 628155.7425693368,
+        "size_variability": 6143.601956867034,
+        "position_spread": 275.90435217247165,
+        "frequency": 3037,
+        "avg_size": 5876.082318077049
+      }
+    }
+  },
+  "key_insights": {
+    "key_findings": [
+      "심각한 클래스 불균형: 최대 4.1배 차이",
+      "극심한 크기 변동성: 20480배 차이 (최대/최소)",
+      "불완전한 그림 다수: 집 9개, 나무 9개 컴포넌트가 30% 미만 존재율",
+      "고난이도 클래스 다수: 28개 클래스가 높은 검출 난이도"
+    ],
+    "model_recommendations": {
+      "YOLO_series": {
+        "pros": [
+          "실시간 처리 가능",
+          "단일 모델로 모든 클래스 검출",
+          "경량화 버전 다양"
+        ],
+        "cons": [
+          "작은 객체 검출 한계",
+          "클래스 불균형에 민감"
+        ],
+        "best_for": "실시간 처리가 중요한 경우",
+        "recommended_version": "YOLOv8 또는 YOLOv11 (최신 성능)"
+      },
+      "DETR_series": {
+        "pros": [
+          "작은 객체 검출 우수",
+          "관계성 모델링 가능",
+          "후처리 불필요"
+        ],
+        "cons": [
+          "느린 추론 속도",
+          "많은 메모리 요구",
+          "학습 시간 길음"
+        ],
+        "best_for": "정확도가 최우선인 경우",
+        "recommended_version": "RT-DETR (속도 개선 버전)"
+      },
+      "Hybrid_approach": {
+        "strategy": "2단계 접근법",
+        "stage1": "YOLO로 집전체, 나무전체 검출",
+        "stage2": "DETR로 세부 컴포넌트 검출",
+        "pros": [
+          "각 단계에 최적화된 모델",
+          "계층적 검출 가능"
+        ],
+        "cons": [
+          "복잡한 파이프라인",
+          "두 모델 관리 필요"
+        ]
+      }
+    },
+    "preprocessing_strategy": {
+      "image_preprocessing": [
+        "적응적 히스토그램 평활화 (CLAHE) - 대비 개선",
+        "가우시안 블러 - 노이즈 제거",
+        "엣지 강화 - 선 명확화"
+      ],
+      "data_augmentation": [
+        "기하학적 변환: 회전(±15°), 스케일링(0.8-1.2), 전단변형",
+        "색상 변환: 밝기(±20%), 대비(±15%), 색조 변경",
+        "특수 증강: 연필 효과, 스캔 품질 시뮬레이션",
+        "Cut-Mix: 불완전한 그림 시뮬레이션"
+      ],
+      "class_balancing": [
+        "Focal Loss 적용 - 클래스 불균형 해결",
+        "가중 샘플링 - 희귀 클래스 oversampling",
+        "SMOTE 변형 - 이미지 도메인 적용"
+      ]
+    },
+    "evaluation_metrics": {
+      "standard_metrics": {
+        "mAP@0.5": "기본 객체 검출 성능",
+        "mAP@0.5:0.95": "다양한 IoU 임계값에서의 성능",
+        "Precision/Recall": "클래스별 정밀도/재현율"
+      },
+      "domain_specific_metrics": {
+        "Component_Completeness_Score": "HTD 컴포넌트 완성도 점수",
+        "Hierarchical_mAP": "전체객체 → 컴포넌트 계층적 평가",
+        "Psychological_Relevance_Score": "심리학적 의미있는 패턴 검출률"
+      },
+      "difficulty_based_metrics": {
+        "Small_Object_mAP": "작은 객체 전용 성능",
+        "Rare_Class_F1": "희귀 클래스 F1 점수",
+        "Edge_Case_Accuracy": "경계 케이스 정확도"
+      }
+    },
+    "next_steps": [
+      "1️⃣ 실제 샘플 이미지 시각적 분석 (구름형 나무, 기울어진 집 확인)",
+      "2️⃣ 베이스라인 모델 구현 (YOLOv8, RT-DETR)",
+      "3️⃣ 도메인 특화 데이터 증강 파이프라인 구축",
+      "4️⃣ 계층적 검출 시스템 설계 및 구현",
+      "5️⃣ 심리학 전문가와 협업하여 결과 검증"
+    ]
+  },
+  "next_steps": [
+    "실제 HTD 샘플 이미지 시각적 분석",
+    "YOLO vs DETR 모델 성능 비교 실험",
+    "도메인 특화 데이터 증강 파이프라인 구축",
+    "계층적 검출 시스템 프로토타입 개발",
+    "심리학 전문가 협업을 통한 검증"
+  ]
+}
