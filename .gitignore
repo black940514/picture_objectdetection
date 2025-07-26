@@ -1,2 +1,83 @@
-266.AI 기반 아동 미술심리 진단을 위한 그림 데이터 구축/
-htd_yolo_dataset/
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.json
+*.h5
+*.pkl
+*.npy
+
+# Image files (주석 처리 - 아동 그림 데이터는 추적 필요)
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.bmp
+# *.tif
+# *.tiff
+
+# Model files
+*.model
+*.weights
+*.pt
+*.pth
+*.pb
+*.onnx
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# AI 관련 임시 파일
+results/
+checkpoints/
+runs/
+wandb/
+/266.AI 기반 아동 미술심리 진단을 위한 그림 데이터 구축/
+/yolo_htd_data/
+/anaconda_projects/
